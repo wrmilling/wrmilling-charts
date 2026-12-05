@@ -259,6 +259,29 @@ entries:
     version: 6.0.0
   mastodon:
   - apiVersion: v2
+    appVersion: v4.7.7
+    created: "2026-12-05T02:07:45.325185108Z"
+    dependencies:
+    - condition: elasticsearch.enabled
+      name: elasticsearch
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 19.19.2
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 14.2.3
+    - condition: redis.enabled
+      name: redis
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 22.0.7
+    description: Mastodon is a free, open-source social network server based on ActivityPub.
+    digest: 24a1e3db791a57cb5e545048c26216cfa2167a141b8fbd400c547aeb03da9d3c
+    name: mastodon
+    type: application
+    urls:
+    - https://github.com/wrmilling/wrmilling-charts/releases/download/mastodon-6.10.8/mastodon-6.10.8.tgz
+    version: 6.10.8
+  - apiVersion: v2
     appVersion: v4.7.6
     created: "2026-11-19T18:45:30.089655867Z"
     dependencies:
@@ -1250,4 +1273,4 @@ entries:
     urls:
     - https://wrmilling.github.io/wrmilling-charts/teamcity-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-19T18:45:30.089815687Z"
+generated: "2026-12-05T02:07:45.325354973Z"
